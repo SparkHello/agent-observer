@@ -1,0 +1,14 @@
+# OpenAI-compatible Chat Completions. For a local server with no key, leave key_env empty.
+terminal:
+  base_url: http://127.0.0.1:1234/v1
+  model: qwen/qwen3.6-35b-a3b
+  key_env: ""
+  timeout: 180
+judge:
+  base_url: http://127.0.0.1:1234/v1
+  model: qwen/qwen3.6-35b-a3b
+  key_env: ""
+  timeout: 180
+repeats: 3
+max_turns: 15
+terminal_retries: 1

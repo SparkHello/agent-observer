@@ -1,0 +1,4 @@
+url: https://data.civicseries.org/releases/monthly.csv
+rows: 150000
+header: "id,station,value"
+row: "{i:06d},north,{value:06d}"

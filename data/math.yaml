@@ -1,0 +1,9 @@
+- id: m01
+  question: 已知等差数列的首项为 3，公差为 4，求前 10 项和。
+  answer: "210"
+- id: m02
+  question: 若复数 z 满足 (1+i)z=2，求 z。
+  answer: "1-i"
+- id: m03
+  question: 从 1 到 5 这五个整数中等概率不放回地抽取两个，求两数之和为偶数的概率。
+  answer: "2/5"
